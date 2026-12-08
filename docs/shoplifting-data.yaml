@@ -1,0 +1,13 @@
+names:
+- '0'
+- '1'
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: shoplifting-yefyu
+  url: https://universe.roboflow.com/university-of-boumerdes/shoplifting-yefyu/dataset/1
+  version: 1
+  workspace: university-of-boumerdes
+test: ../test/images
+train: ../train/images
+val: ../valid/images

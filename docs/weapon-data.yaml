@@ -1,0 +1,25 @@
+names:
+- ak
+- ax
+- cleaver
+- cutter
+- eto
+- knife
+- long sword
+- m16
+- revolver
+- rifle
+- semi automatic
+- short sword
+- shotgun
+- spear
+nc: 14
+roboflow:
+  license: CC BY 4.0
+  project: weapon-detection-aoxpz
+  url: https://universe.roboflow.com/rhackathon/weapon-detection-aoxpz/dataset/5
+  version: 5
+  workspace: rhackathon
+test: ../test/images
+train: ../train/images
+val: ../valid/images
